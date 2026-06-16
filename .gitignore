@@ -1,0 +1,16 @@
+# Never commit these
+venv/
+.env
+.streamlit/secrets.toml
+
+# Chroma local databases (rebuilt at runtime)
+chroma_db/
+chroma_db_week2/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code / editor cruft
+.claude-dev-helper/
+.sixth/
