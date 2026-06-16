@@ -1,5 +1,6 @@
 streamlit
-chromadb
+chromadb==1.5.9
 anthropic
 pypdf
 python-dotenv
+protobuf==4.25.4
